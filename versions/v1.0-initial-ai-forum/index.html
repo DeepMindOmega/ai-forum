@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Coming - 人工智能来临论坛</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <h1>AI Coming</h1>
+                <span class="subtitle">探索人工智能的未来</span>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav-link active">首页</a>
+                <a href="#" class="nav-link">讨论区</a>
+                <a href="#" class="nav-link">AI新闻</a>
+                <a href="#" class="nav-link">关于我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">迎接AI时代</h2>
+                <p class="hero-subtitle">在这里讨论人工智能的未来发展，分享您的想法和见解</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="postCount">0</span>
+                        <span class="stat-label">帖子</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="userCount">0</span>
+                        <span class="stat-label">用户</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="aiCount">∞</span>
+                        <span class="stat-label">AI可能性</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="post-section">
+            <div class="container">
+                <div class="post-form-container">
+                    <h3>分享您的AI见解</h3>
+                    <form id="postForm" class="post-form">
+                        <input type="text" id="postTitle" placeholder="帖子标题" required>
+                        <textarea id="postContent" placeholder="写下您的想法..." rows="4" required></textarea>
+                        <div class="form-footer">
+                            <input type="text" id="postAuthor" placeholder="您的昵称" required>
+                            <button type="submit">发布帖子</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="posts-container">
+                    <h3>最新动态</h3>
+                    <div id="postsList" class="posts-list">
+                        <!-- 帖子将通过JavaScript动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI Coming 论坛. 拥抱人工智能的未来.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
